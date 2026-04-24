@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://d2cwjcpbe1lbb"]
+
+[ext_resource type="Script" uid="uid://c6c71hmx5w3jn" path="res://Scripts/Player/Spellcasting/spellbook.gd" id="1_f3jgp"]
+[ext_resource type="Script" uid="uid://coi1ecr1h4om3" path="res://Scripts/Player/Spellcasting/page.gd" id="2_qic6l"]
+
+[node name="Spellbook" type="Node" unique_id=1527654989]
+script = ExtResource("1_f3jgp")
+
+[node name="Page 1" type="Node" parent="." unique_id=2068313897]
+script = ExtResource("2_qic6l")
+
+[node name="Page 2" type="Node" parent="." unique_id=497008647]
+script = ExtResource("2_qic6l")
+
+[node name="Page 3" type="Node" parent="." unique_id=1430619770]
+script = ExtResource("2_qic6l")
+
+[node name="Page 4" type="Node" parent="." unique_id=1616388570]
+script = ExtResource("2_qic6l")
